@@ -17,7 +17,7 @@ A simplified Python application for placing orders on the Binance Futures Testne
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Rishabh23112/Trading_Bot.git
    cd Trading_Bot
    ```
 
