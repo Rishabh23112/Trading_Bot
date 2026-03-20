@@ -2,6 +2,15 @@
 
 A simplified Python application for placing orders on the Binance Futures Testnet (USDT-M).
 
+## Image and Video
+<img width="673" height="359" alt="image" src="https://github.com/user-attachments/assets/556ce56e-9482-4a78-9f67-ff58db7d1b86" />
+
+
+https://github.com/user-attachments/assets/a1e80689-fb95-44c5-adb4-24ae15a6f6fe
+
+
+
+
 ## Features
 - Place **MARKET**, **LIMIT**, and **STOP_LIMIT** orders.
 - Support for **BUY** and **SELL** sides.
